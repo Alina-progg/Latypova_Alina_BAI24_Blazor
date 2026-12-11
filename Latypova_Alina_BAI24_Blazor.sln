@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Latypova_Alina_BAI24_Blazor", "Latypova_Alina_BAI24_Blazor.csproj", "{311CB587-B49C-4F1C-8C46-1F39A8CD9E35}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{311CB587-B49C-4F1C-8C46-1F39A8CD9E35}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{311CB587-B49C-4F1C-8C46-1F39A8CD9E35}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{311CB587-B49C-4F1C-8C46-1F39A8CD9E35}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{311CB587-B49C-4F1C-8C46-1F39A8CD9E35}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6CA7B7C-4C35-4F5A-B28C-C66EE6194205}
+	EndGlobalSection
+EndGlobal
